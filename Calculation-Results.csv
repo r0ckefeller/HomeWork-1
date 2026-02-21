@@ -1,0 +1,4 @@
+N, Nin, |PI - Pi|, Execution time, Time per point1000000, 785172, 3.14069, 0.000904654, 0.105409, 1.05409e-07
+N, Nin, |PI - Pi|, Execution time, Time per point10000000, 7853785, 3.14151, 7.86536e-05, 1.09309, 1.09309e-07
+N, Nin, |PI - Pi|, Execution time, Time per point100000000, 78540068, 3.1416, 1.00664e-05, 12.9476, 1.29476e-07
+N, Nin, |PI - Pi|, Execution time, Time per point1000000000, 785408920, 3.14164, 4.30264e-05, 128.931, 1.28931e-07
