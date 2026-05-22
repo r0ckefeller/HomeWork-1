@@ -6,9 +6,14 @@
 
 using namespace std;
 
+/*
+* Метод Монте-Карло обчислення приблизного значення числа пі
+* Виконав Василенко Владислав, КІ-42
+*/
+
 int main()
 {
-    long long N = 10000000000;           //Кількість точок
+    long long N = 1000000000;           //Кількість точок
     long long Nin = 0;           //Кількість точок, що попали в коло
     double x = 0, y = 0;           //Координати для кожної згенерованої точки
     double Pi;           //Результат обрахунку (приблизне значення числа PI)
@@ -37,21 +42,14 @@ int main()
     cout << "Execution time: " << duration.count() << " s." << endl;
     cout << "Time per point: " << duration.count() / N << " s." << endl;
 
-    ofstream file("C:/Visual Studio Projects/repos/Calculation-Results.csv", ios::app);           //Відкриття файлу
+    ofstream file("C:/Visual Studio Projects/repos/HomeWork-1 Repository/Calculation-Results.csv", ios::app);           //Відкриття файлу
 
     if (!file) {           //Перевірка відкриття файлу
         cout << "File open error\n";
         return 1;
     }
 
-    file << "N, Nin, |PI - Pi|, Execution time, Time per point";
-    file << N << ", "           //Запис результату до файлу
-        << Nin << ", "
-        << Pi << ", "
-        << abs(pi - Pi) << ", "
-        << duration.count() << ", "
-        << duration.count() / N
-        << "\n";
+    file << N << ";" << Pi << ";" << abs(pi - Pi) << ";" << duration.count() << ";" << duration.count() / N << "\n";           //Запис результатів
 
     file.close();           //Закриття файлу
 }
